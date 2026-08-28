@@ -106,5 +106,4 @@ jupyter notebook "Getting Started.ipynb"
 ## Author
 
 * **GitHub:** [@sonu786786](https://www.google.com/search?q=https://github.com/sonu786786)
-
 ```
