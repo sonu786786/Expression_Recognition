@@ -108,12 +108,3 @@ jupyter notebook "Getting Started.ipynb"
 * **GitHub:** [@sonu786786](https://www.google.com/search?q=https://github.com/sonu786786)
 
 ```
-
----
-
-### Quick Steps to Apply This:
-1. Go to your repo: [github.com/sonu786786/Expression_Recognition](https://github.com/sonu786786/Expression_Recognition).
-2. Click on **`README.md`** and select the **Edit (pencil icon)**.
-3. Replace the current text with the markdown above and click **Commit changes**.
-
-```
